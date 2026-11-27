@@ -11,7 +11,7 @@ We are publishing a recording of the panel discussion **“Local energy as a joi
 >
 > 👉 <i class="fa-solid fa-newspaper"></i> About the event: [**read more**](/posts/local-energy-zielona-lesznowola/).
 >
-> 👉 <i class="fa-brands fa-youtube" style="color: #ff0000;"></i> Project YouTube channel: **@KlasterPlus**.
+> 👉 <i class="fa-brands fa-youtube" style="color: #ff0000;"></i> Kanał YouTube projektu: [**@KlasterPlus**](https://www.youtube.com/@KlasterPlus).
 {: .prompt-tip }
 
 Recording provided by the Municipality of Lesznowola – Green Lesznowola programme.
