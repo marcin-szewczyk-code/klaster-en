@@ -7,6 +7,12 @@ pin: false
 
 On 29 September 2026, a meeting on local energy and energy security was held in Lesznowola as part of the “Green Lesznowola” programme. The programme is part of the project “Improving the Energy Efficiency of Educational Buildings in the Lesznowola Municipality”, funded under Poland’s National Recovery Plan (***pl. KPO***).
 
+> **Related materials**<br>
+>
+> 👉 <i class="fa-solid fa-video"></i> Video recording and transcript: [**view materials**](/posts/local-energy-zielona-lesznowola-video/).
+>
+{: .prompt-tip }
+
 **Dr Tadeusz Daszczyński**, KLASTER+ Project Leader, took part in the panel discussion **“Local Energy as a Foundation for Security and Development.”**
 
 The panel also included:
